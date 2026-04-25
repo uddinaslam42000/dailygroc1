@@ -1,0 +1,92 @@
+﻿[
+    {
+        "id": 1,
+        "name": "Fruits",
+        "image": "\/images\/categories\/Fruits-1775237596.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Spices & Masala",
+        "image": "https:\/\/images.unsplash.com\/photo-1596040033229-a9821ebd058d?q=80&w=400&h=400&auto=format&fit=crop"
+    },
+    {
+        "id": 9,
+        "name": "Munchies",
+        "image": "\/images\/categories\/munchies-1775264255.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Cold Drinks & Juices",
+        "image": "\/images\/categories\/cold-drinks-juices-1775264240.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Instant & Frozen Food",
+        "image": "\/images\/categories\/instant-frozen-food-1775237657.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Tea, Coffee & Milk Drinks",
+        "image": "\/images\/categories\/tea-coffee-milk-drinks-1775237673.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Bakery & Biscuits",
+        "image": "\/images\/categories\/bakery-biscuits-1775237686.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Sweet Tooth",
+        "image": "\/images\/categories\/sweet-tooth-1775264272.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Atta, Rice & Dal",
+        "image": "\/images\/categories\/atta-rice-dal-1775264293.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Dry Fruits, Masala & Oil",
+        "image": ""
+    },
+    {
+        "id": 17,
+        "name": "Sauces & Spreads",
+        "image": "\/images\/categories\/sauces-spreads-1775264307.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Chicken, Meat & Fish",
+        "image": "\/images\/categories\/chicken-meat-fish-1775237720.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Paan Corner",
+        "image": "\/images\/categories\/paan-corner-1775264322.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Organic & Premium",
+        "image": ""
+    },
+    {
+        "id": 21,
+        "name": "Baby Care",
+        "image": ""
+    },
+    {
+        "id": 22,
+        "name": "Pharma & Wellness",
+        "image": "\/images\/categories\/pharma-wellness-1775265143.jpg"
+    },
+    {
+        "id": 23,
+        "name": "Cleaning Essentials",
+        "image": ""
+    },
+    {
+        "id": 24,
+        "name": "Fresh Vegetables",
+        "image": "\/images\/categories\/fresh-vegetables-1775237585.jpg"
+    }
+]
